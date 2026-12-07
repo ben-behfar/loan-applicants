@@ -1,0 +1,9 @@
+column,missing_count,missing_percent
+applicant_id,0,0.0
+age,100,2.0
+annual_income,250,5.0
+loan_amount,388,7.76
+credit_score,490,9.8
+debt_to_income_ratio,242,4.84
+employment_years,247,4.94
+previous_default,150,3.0
